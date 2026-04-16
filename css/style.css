@@ -1,0 +1,133 @@
+body {
+    background-color: aliceblue;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: darkslategray;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: midnightblue;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    background-color: royalblue;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+main {
+    width: 85%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border: 2px solid lightgray;
+    border-radius: 15px;
+    min-height: 500px;
+}
+
+h1, h2 {
+    color: navy;
+    border-bottom: 2px solid orange;
+    padding-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background-color: darkslateblue;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    border: 1px solid silver;
+    padding: 10px;
+}
+
+table tr:nth-child(even) {
+    background-color: snow;
+}
+
+table tr:hover {
+    background-color: lightcyan;
+}
+
+form {
+    display: block;
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: darkgreen;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+button {
+    background-color: seagreen;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: limegreen;
+    box-shadow: 2px 2px 5px gray;
+}
+
+footer {
+    background-color: darkslategray;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+}
